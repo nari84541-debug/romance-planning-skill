@@ -1,0 +1,4 @@
+interface:
+  display_name: "情感线与人物反应分析"
+  short_description: "依据已有材料分析人物选择、双向反应、情绪效果与章节衔接"
+  default_prompt: "用 $plan-romance-reactions 分析我提供的材料，区分已知、推断和待补条件，只做结构分析。"
